@@ -26,6 +26,8 @@ End-to-end vendor risk assessments, control gap analyses, and remediation workfl
 ## Master Vendor Risk Register & Executive KPI Dashboard
 
 * **Workpaper:** [`TPRM_Master_Vendor_Risk_Register_2026.xlsx`](./TPRM_Master_Vendor_Risk_Register_2026.xlsx)
+* **Live Interactive View:** [Open Master Risk Register & KPI Dashboard in Google Sheets](https://docs.google.com/spreadsheets/d/1lzng8FKJiTs4ssG-Rz-Tqz_SKseZzZ1DhyUGJMhxpJY/edit?gid=0#gid=0)
+
 * **Overview:** Multi-vendor TPRM issue-tracking register mapping inherent-to-residual risk scoring (`Likelihood × Impact`), framework control references (`ISO/IEC 27001`, `SOC 2`, `HIPAA`, `UK GDPR`, `DPDPA 2023`), compensating controls, and automated `COUNTIFS` executive KPIs across Tier-1 vendor engagements (`Acme Cloud Inc.` and `Ridgeline Care AI`).
 
 ## Core Tools & Frameworks Demonstrated
