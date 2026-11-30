@@ -23,6 +23,10 @@ End-to-end vendor risk assessments, control gap analyses, and remediation workfl
   * Closed master assessment (`VRA0003002`) at `3 - Moderate` residual risk under Conditional Approval.
 
 ---
+## Master Vendor Risk Register & Executive KPI Dashboard
+
+* **Workpaper:** [`TPRM_Master_Vendor_Risk_Register_2026.xlsx`](./TPRM_Master_Vendor_Risk_Register_2026.xlsx)
+* **Overview:** Multi-vendor TPRM issue-tracking register mapping inherent-to-residual risk scoring (`Likelihood × Impact`), framework control references (`ISO/IEC 27001`, `SOC 2`, `HIPAA`, `UK GDPR`, `DPDPA 2023`), compensating controls, and automated `COUNTIFS` executive KPIs across Tier-1 vendor engagements (`Acme Cloud Inc.` and `Ridgeline Care AI`).
 
 ## Core Tools & Frameworks Demonstrated
 * **GRC Platform:** ServiceNow VRM (`core_company`, `sn_vdr_risk_asmt_engagement`, `sn_vdr_risk_asmt`, `sn_vdr_risk_asmt_issue`, `sn_vdr_risk_asmt_task`, repeating assessment rules)
