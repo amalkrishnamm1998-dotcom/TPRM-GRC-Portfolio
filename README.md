@@ -8,7 +8,7 @@ End-to-end vendor risk assessments, control gap analyses, and remediation workfl
 
 ### 1. Ridgeline Care — Ambient AI Clinical Documentation Onboarding
 * **Workpaper:** [`Ridgeline Care Rapid Onboarding.pdf`](./Ridgeline%20Care%20Rapid%20Onboarding.pdf)
-* **Scope & Criticality:** Tier 1 (Very High) SaaS/AI vendor processing ~240,000 patient records with bidirectional FHIR write access into production EHR ($410,000/year).
+* **Scope & Criticality:** Tier 1 (Very High) SaaS/AI vendor processing ~240,000 patient records with bidirectional FHIR write access into production EHR ($410,000/year | $1.23M 3-Year TCV).
 * **Key Risk Findings & Mitigations:**
   * Logged High-priority issue (`VRI0003008`) for missing Multi-Factor Authentication (MFA) on vendor administrator accounts.
   * Enforced pre-go-live remediation gating (`VRT0003002`), restricted Phase 1 rollout to 2 outpatient clinics (40 clinicians), and secured $10M cyber liability indemnification.
